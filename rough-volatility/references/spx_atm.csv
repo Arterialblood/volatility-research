@@ -1,0 +1,8 @@
+months,variance,variance_log_strike_slope,split
+1,.0123,-.1601,fit
+2,.0149,-.1372,test
+3,.0161,-.1221,fit
+6,.0183,-.0945,fit
+9,.0195,-.0815,test
+15,.0209,-.0679,fit
+21,.022,-.0594,test
