@@ -20,4 +20,4 @@ The pricing scripts run with the included inputs. The empirical forecasts requir
 
 Start with the [GARCH volatility calculation](R代码/GARCHVOL.R), then explore the [factor construction and backtest scripts](R代码/) for idiosyncratic volatility, portfolio performance and market regimes.
 
-[Browse the quantitative finance portfolio](https://github.com/Arterialblood/data-science-portfolio)
+[Browse the quantitative finance portfolio](https://github.com/Arterialblood/quant-research-portfolio)
